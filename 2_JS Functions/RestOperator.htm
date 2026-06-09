@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rest Operator</title>
+    <script>
+        // first i will make a sum function
+        function sum(name , ...args){
+            // console.log(args); // output => see on web console and you will see some arguments with some value that are in objects(value vo hogi jo humne niche abhi function ko two bar call kiya hai)
+            let sum = 0;
+            for(let i in args){
+                sum += args[i];
+
+            }
+           document.write(sum +  "<br>");
+        }
+
+    
+        // calling of functions
+        sum("yahoo baba" , 10 , 20 , 30);
+        sum(20 , 30);
+
+    </script>
+</head>
+<body>
+    
+</body>
+</html>
