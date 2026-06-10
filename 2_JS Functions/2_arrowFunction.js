@@ -3,3 +3,7 @@ let welcome = (name , age) => {
 }
 
 console.log(welcome("Lakhan Gomawat" , 25));
+
+
+
+

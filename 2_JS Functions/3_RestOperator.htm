@@ -5,7 +5,21 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Rest Operator</title>
     <script>
-        // first i will make a sum function
+        // understanding the rest operator condition
+        // lets make simple addition function
+        function addNumber(...number){ //  bracket me three dots means, hum rest operator ka use kare hai
+            let sum = 0;
+            for(let i in number){
+                sum = sum + number[i];
+
+            }
+            return sum;
+        }
+        console.log(addNumber(10 , 20));
+        console.log(addNumber(10 , 20 , 30));
+
+
+        // first i will make a sum function with some passing some string with arguments
         function sum(name , ...args){
             // console.log(args); // output => see on web console and you will see some arguments with some value that are in objects(value vo hogi jo humne niche abhi function ko two bar call kiya hai)
             let sum = 0;
